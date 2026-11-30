@@ -20,6 +20,7 @@ And, Check out my [leetcode profile](https://leetcode.com/u/elsolh) if you get t
 | 1    | Two Sum                                    | [notes](./1/solution.md)    |
 | 27   | Remove Element                             | [notes](./27/solution.md)   |
 | 58   | Length of Last Word                        | [notes](./58/solution.md)   |
+| 88   | Merge Sorted Array                         | [notes](./88/solution.md)   |
 | 125  | Valid Palindrome                           | [notes](./125/solution.md)  |
 | 217  | Contains Duplicate                         | [notes](./217/solution.md)  |
 | 242  | Valid Anagram                              | [notes](./242/solution.md)  |
