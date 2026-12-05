@@ -18,6 +18,7 @@ And, Check out my [leetcode profile](https://leetcode.com/u/elsolh) if you get t
 | #    | Problem                                    | Notes                       |
 |------|--------------------------------------------|-----------------------------|
 | 1    | Two Sum                                    | [notes](./0001/solution.md) |
+| 20   | Valid Parentheses                          | [notes](./0020/solution.md) |
 | 27   | Remove Element                             | [notes](./0027/solution.md) |
 | 58   | Length of Last Word                        | [notes](./0058/solution.md) |
 | 88   | Merge Sorted Array                         | [notes](./0088/solution.md) |
