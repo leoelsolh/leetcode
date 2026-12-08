@@ -14,19 +14,6 @@ Anyway, enough blabbering, heres my solution.
 
 ### **Solution Code:**
 ```go
-package main
-
-import "fmt"
-
-func main() {
-	fmt.Println(isValid("()"))   // true
-	fmt.Println(isValid("(]"))   // false
-	fmt.Println(isValid("([])")) // true
-	fmt.Println(isValid("([)]")) // false
-	fmt.Println(isValid("(("))   // false
-	fmt.Println(isValid("]"))    // false
-}
-
 func isValid(s string) bool {
 	if len(s)%2 != 0 {
 		return false

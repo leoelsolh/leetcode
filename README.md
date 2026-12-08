@@ -29,6 +29,7 @@ And, Check out my [leetcode profile](https://leetcode.com/u/elsolh) if you get t
 | 344  | Reverse String                             | [notes](./0344/solution.md) |
 | 485  | Maximum Consecutive Ones                   | [notes](./0485/solution.md) |
 | 977  | Squares of a Sorted Array                  | [notes](./0977/solution.md) |
+| 1047 | Remove All Adjacent Duplicates in String   | [notes](./1047/solution.md) |
 | 1480 | Running Sum of 1d Array                    | [notes](./1480/solution.md) |
 | 1672 | Richest Customer Wealth                    | [notes](./1672/solution.md) | 
 | 2124 | Check if All A's Appears Before All B's    | [notes](./2124/solution.md) |
